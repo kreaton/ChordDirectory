@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/kreaton/ChordDirectory?style=flat&logo=github&color=yellow)](https://github.com/kreaton/ChordDirectory/stargazers)
 
-⭐ If Chord Directory helps you find your way around the keyboard, [star it on GitHub](https://github.com/kreaton/ChordDirectory). It's free, made by one developer, and stars are how other people find it.
+⭐ If Chord Directory helps you find your way around the keyboard, [star it on GitHub](https://github.com/kreaton/ChordDirectory). It's free, made by one developer, and stars are how other people find it. I'd also be grateful if you [buy me a coffee ☕](https://www.buymeacoffee.com/phejndorf) to show your appreciation.
 
 ![Chord Directory: D♭maj9 on the keyboard, next to the chord directory](images/banner.png)
 
